@@ -40,11 +40,12 @@ class Car(models.Model):
     name = models.CharField(max_length=100)
 class CarAdmin(admin.ModelAdmin):
     list_display = ('model', 'color', 'price', 'name')  
-
+```
 ## OUTPUT
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 214105" src="https://github.com/user-attachments/assets/45b45e75-9dc1-4e72-9501-b207e09de527" />
 
-![alt text](image-1.png)
+
 
 ## RESULT
 Thus the program for creating car inventory database database using ORM hass been executed successfully
